@@ -1,0 +1,77 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: lato,sans-serif;
+}
+
+img{
+    width: 100%;
+}
+
+body{
+        background-color: #ffffff;
+}
+.header{ 
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding-left:250px ;
+    padding-right: 300px;
+    padding-top: 20px;
+}
+.header .logo{
+    width: 250px;
+}
+nav{
+    display: flex;
+    gap: 50px;
+    /* font-size: 30px; */
+    font-family: lato, sans-serif;
+    ;
+  
+}
+nav a{
+    text-decoration: none;
+    list-style: none;
+    font-weight: 600;
+    color: black;
+    
+
+    
+}
+nav a:hover{
+    color: rgb(43, 197, 239);
+}
+.main{
+    background-color:#194457;
+    height: 100vh;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    justify-content: center;
+    padding-top: 290px;
+
+} 
+
+.box h1{
+    font-size: 60px;
+    text-align: center;
+    color: white;
+}
+.box button{
+
+    align-items: center;
+    justify-content: center;
+    display:flex ;
+    width: 220px;
+    height: 80px;
+    border-radius: 30px;
+    background-color: white;
+}
